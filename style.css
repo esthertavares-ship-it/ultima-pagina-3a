@@ -152,3 +152,17 @@ h1 em,h2 em{color:#a8bfd7}
 body,.topbar,.hero,.moments,.about,footer{background:#000}
 .credits-panel{background:#080808;border-color:#292929}
 .photo-card{background:#080808;border-color:#242424}
+
+
+/* Relatos do ano */
+.year-stories{background:#000;border-top:1px solid #171717}
+.story-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.story-card{position:relative;padding:25px 26px 27px;background:#080808;border:1px solid #242424;border-radius:14px;min-height:190px}
+.story-number{font:700 10px 'DM Sans',sans-serif;letter-spacing:2px;color:#7898b8}
+.story-card h3{font:700 20px 'Manrope',sans-serif;color:var(--branco);margin:18px 0 10px;letter-spacing:-.5px}
+.story-card p{margin:0;color:#c3d3e5;font-size:13px;line-height:1.8}
+@media(max-width:700px){
+  .story-grid{grid-template-columns:1fr;gap:12px}
+  .story-card{padding:22px;min-height:0}
+  .story-card h3{font-size:19px;margin-top:14px}
+}
