@@ -121,3 +121,29 @@ footer{padding:65px 9% 26px;background:#061122}
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important}
 }
+
+/* Azul mais suave: tons frios e discretos, sem brilho fluorescente */
+:root{
+  --azul:#587da5;
+  --azul-claro:#a8bfd7;
+  --linha:#2b4058;
+}
+.brand-mark{background:#45698e}
+.hero{
+  background:radial-gradient(ellipse at 82% 35%,#203b59 0,transparent 36%),linear-gradient(135deg,#0a1b2d,#071426 65%);
+}
+.hero:before{border-color:#47627e}
+.hero:after{border-color:#607b98}
+.eyebrow,.hero-bottom,.about-kicker,.credit-label{color:#9bb3cc}
+.hero .eyebrow span{color:#7898b8}
+h1 em,h2 em{color:#a8bfd7}
+.hero-link{background:#496d93;box-shadow:0 8px 24px #0004}
+.hero-link:hover{background:#587da5}
+.hero-link span{color:#d4e0ed}
+.photo-card{border-color:#293f59}
+.photo-card:hover{border-color:#587da5}
+.gallery-hint strong{color:#a8bfd7}
+.about-year{color:#a8bfd7}
+.credit-rule{background:#344b65}
+.credit-label{color:#a8bfd7}
+.footer-bottom a{color:#a8bfd7}
